@@ -1,8 +1,7 @@
-# Working Group Outputs for "Accelerating Mathematical Discovery: a crash course in AI and computation"
+# Working Projects for "Accelerating Mathematical Discovery: a crash course in AI and computation"
 
-## [Skills Overview](https://github.com/aimathconference/skills)
-
-A practical introduction to creating reusable AI skills to extend the capabilities of large language models (LLMs) for mathematical research. This repository includes guidance, resources, and an example skill for searching and researching papers on arXiv by the official API.
+Projects whose development started at the conference "Accelerating Mathematical Discovery: a crash cours in AI and computation", hosted in Capitola, CA, from October 28th to November 1st. This workshop was generously supported by the AI
+For Math Fund, which is run by Renaissance Philanthropy and funded by XTX Markets
 
 ## [EigenReel](https://github.com/EigenReel)
 
